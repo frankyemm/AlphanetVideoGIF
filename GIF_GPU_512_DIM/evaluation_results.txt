@@ -1,0 +1,70 @@
+RESULTADOS FINALES (GPU DALI)
+==============================
+Precisión Global: 95.55%
+
+Matriz de Confusión:
+[[275,   0,   0, ...,   0,   0,   1],
+ [  1, 239,   0, ...,   0,   0,   0],
+ [  0,   0, 250, ...,   0,   0,   0],
+ ...,
+ [  0,   0,   0, ...,  92,   0,   0],
+ [  0,   0,   1, ...,   0, 257,   1],
+ [  0,   0,   0, ...,   0,   1, 301]]
+
+Reporte Detallado:
+                    precision    recall  f1-score   support
+
+    ApplyEyeMakeup       0.99      1.00      0.99       276
+     ApplyLipstick       1.00      1.00      1.00       240
+           Archery       0.95      0.98      0.96       255
+      BabyCrawling       0.91      0.87      0.89       267
+       BalanceBeam       0.93      0.76      0.83       196
+      BandMarching       0.94      0.92      0.93       413
+     BaseballPitch       0.99      0.99      0.99       196
+        Basketball       0.92      0.95      0.94       162
+    BasketballDunk       0.89      0.92      0.91        73
+        BenchPress       1.00      1.00      1.00       236
+            Biking       0.78      0.88      0.83       241
+         Billiards       1.00      1.00      1.00       504
+       BlowDryHair       0.96      0.99      0.98       326
+    BlowingCandles       0.92      0.93      0.93       153
+  BodyWeightSquats       1.00      0.99      0.99       256
+           Bowling       0.95      0.91      0.93       231
+ BoxingPunchingBag       0.99      0.97      0.98       518
+    BoxingSpeedBag       0.98      0.99      0.98       547
+      BreastStroke       1.00      1.00      1.00       201
+     BrushingTeeth       0.99      0.99      0.99       518
+      CleanAndJerk       0.99      0.98      0.99       324
+       CliffDiving       0.71      0.45      0.55       108
+    CricketBowling       0.95      0.89      0.92       117
+       CricketShot       0.96      0.97      0.97       143
+  CuttingInKitchen       0.98      0.98      0.98       254
+            Diving       0.98      0.93      0.96       334
+          Drumming       0.99      0.99      0.99       587
+           Fencing       0.95      0.92      0.94       222
+FieldHockeyPenalty       1.00      0.98      0.99       229
+   FloorGymnastics       0.76      0.94      0.84       198
+      FrisbeeCatch       0.94      0.93      0.93       112
+        FrontCrawl       0.95      0.95      0.95       219
+         GolfSwing       1.00      0.99      0.99       310
+           Haircut       0.97      0.97      0.97       343
+       HammerThrow       0.99      0.99      0.99       270
+         Hammering       0.99      0.99      0.99       289
+  HandstandPushups       0.98      1.00      0.99       165
+  HandstandWalking       0.95      0.93      0.94       210
+       HeadMassage       0.95      0.93      0.94       321
+          HighJump       0.80      0.66      0.73       143
+         HorseRace       0.98      0.98      0.98       505
+       HorseRiding       0.81      0.91      0.85       321
+          HulaHoop       0.98      0.99      0.98       165
+        IceDancing       0.98      0.98      0.98       447
+      JavelinThrow       0.88      0.74      0.81       154
+     JugglingBalls       0.99      1.00      1.00       425
+          JumpRope       1.00      1.00      1.00       756
+       JumpingJack       0.99      0.97      0.98        95
+          Kayaking       0.79      0.90      0.84       286
+          Knitting       0.94      0.98      0.96       307
+
+          accuracy                           0.96     14168
+         macro avg       0.94      0.94      0.94     14168
+      weighted avg       0.96      0.96      0.96     14168

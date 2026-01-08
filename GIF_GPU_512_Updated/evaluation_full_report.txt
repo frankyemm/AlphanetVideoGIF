@@ -1,0 +1,70 @@
+=== REPORTE DE EVALUACIÓN ALPHANET GIF ===
+Precisión Global: 97.93%
+
+DETALLE POR CLASE:
+                    precision    recall  f1-score   support
+
+    ApplyEyeMakeup       1.00      1.00      1.00       133
+     ApplyLipstick       1.00      1.00      1.00       116
+           Archery       1.00      0.99      1.00       123
+      BabyCrawling       0.96      0.94      0.95       126
+       BalanceBeam       0.98      0.95      0.96        92
+      BandMarching       0.99      0.97      0.98       197
+     BaseballPitch       1.00      0.99      0.99        90
+        Basketball       1.00      0.96      0.98        76
+    BasketballDunk       0.94      0.91      0.92        32
+        BenchPress       1.00      1.00      1.00       109
+            Biking       0.83      0.96      0.89       114
+         Billiards       1.00      1.00      1.00       247
+       BlowDryHair       0.99      1.00      0.99       159
+    BlowingCandles       0.97      0.99      0.98        70
+  BodyWeightSquats       1.00      0.99      1.00       119
+           Bowling       0.97      0.94      0.96       106
+ BoxingPunchingBag       0.99      1.00      0.99       249
+    BoxingSpeedBag       1.00      1.00      1.00       262
+      BreastStroke       1.00      1.00      1.00        96
+     BrushingTeeth       1.00      1.00      1.00       252
+      CleanAndJerk       0.99      1.00      0.99       155
+       CliffDiving       0.89      0.63      0.74        51
+    CricketBowling       1.00      0.94      0.97        53
+       CricketShot       0.99      1.00      0.99        66
+  CuttingInKitchen       1.00      1.00      1.00       121
+            Diving       0.99      0.96      0.97       159
+          Drumming       1.00      1.00      1.00       292
+           Fencing       1.00      0.97      0.99       103
+FieldHockeyPenalty       1.00      1.00      1.00       107
+   FloorGymnastics       0.83      0.94      0.88        95
+      FrisbeeCatch       0.98      1.00      0.99        52
+        FrontCrawl       0.97      0.97      0.97       105
+         GolfSwing       1.00      1.00      1.00       151
+           Haircut       0.98      0.99      0.98       164
+       HammerThrow       1.00      1.00      1.00       128
+         Hammering       0.98      0.98      0.98       134
+  HandstandPushups       1.00      1.00      1.00        76
+  HandstandWalking       0.96      0.95      0.96       101
+       HeadMassage       0.98      1.00      0.99       152
+          HighJump       0.91      0.80      0.85        65
+         HorseRace       1.00      0.99      0.99       247
+       HorseRiding       0.87      0.97      0.92       152
+          HulaHoop       1.00      1.00      1.00        74
+        IceDancing       0.99      0.99      0.99       214
+      JavelinThrow       0.93      0.80      0.86        71
+     JugglingBalls       1.00      1.00      1.00       203
+          JumpRope       1.00      1.00      1.00       369
+       JumpingJack       1.00      1.00      1.00        41
+          Kayaking       0.88      0.93      0.90       136
+          Knitting       1.00      0.99      1.00       147
+
+          accuracy                           0.98      6752
+         macro avg       0.97      0.97      0.97      6752
+      weighted avg       0.98      0.98      0.98      6752
+
+
+MATRIZ DE CONFUSIÓN (TEXTO):
+[[133,   0,   0, ...,   0,   0,   0],
+ [  0, 116,   0, ...,   0,   0,   0],
+ [  0,   0, 122, ...,   0,   0,   0],
+ ...,
+ [  0,   0,   0, ...,  41,   0,   0],
+ [  0,   0,   0, ...,   0, 126,   0],
+ [  0,   0,   0, ...,   0,   0, 146]]

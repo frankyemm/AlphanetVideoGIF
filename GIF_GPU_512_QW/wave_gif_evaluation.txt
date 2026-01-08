@@ -1,0 +1,59 @@
+Reporte Wave-GIF
+Acc: 99.91% | Spikes: 38.0%
+
+                    precision    recall  f1-score   support
+
+    ApplyEyeMakeup       1.00      1.00      1.00       133
+     ApplyLipstick       1.00      1.00      1.00       116
+           Archery       1.00      1.00      1.00       123
+      BabyCrawling       1.00      1.00      1.00       126
+       BalanceBeam       1.00      1.00      1.00        92
+      BandMarching       1.00      1.00      1.00       197
+     BaseballPitch       1.00      1.00      1.00        90
+        Basketball       1.00      1.00      1.00        76
+    BasketballDunk       1.00      0.97      0.98        32
+        BenchPress       1.00      1.00      1.00       109
+            Biking       0.99      1.00      1.00       114
+         Billiards       1.00      1.00      1.00       247
+       BlowDryHair       1.00      1.00      1.00       159
+    BlowingCandles       1.00      1.00      1.00        70
+  BodyWeightSquats       1.00      1.00      1.00       119
+           Bowling       1.00      1.00      1.00       106
+ BoxingPunchingBag       1.00      1.00      1.00       249
+    BoxingSpeedBag       1.00      1.00      1.00       262
+      BreastStroke       1.00      1.00      1.00        96
+     BrushingTeeth       1.00      1.00      1.00       252
+      CleanAndJerk       1.00      1.00      1.00       155
+       CliffDiving       1.00      0.92      0.96        51
+    CricketBowling       1.00      1.00      1.00        53
+       CricketShot       1.00      1.00      1.00        66
+  CuttingInKitchen       1.00      1.00      1.00       121
+            Diving       1.00      1.00      1.00       159
+          Drumming       1.00      1.00      1.00       292
+           Fencing       1.00      1.00      1.00       103
+FieldHockeyPenalty       1.00      1.00      1.00       107
+   FloorGymnastics       1.00      1.00      1.00        95
+      FrisbeeCatch       1.00      1.00      1.00        52
+        FrontCrawl       1.00      1.00      1.00       105
+         GolfSwing       1.00      1.00      1.00       151
+           Haircut       1.00      1.00      1.00       164
+       HammerThrow       1.00      1.00      1.00       128
+         Hammering       1.00      1.00      1.00       134
+  HandstandPushups       1.00      1.00      1.00        76
+  HandstandWalking       0.99      1.00      1.00       101
+       HeadMassage       1.00      1.00      1.00       152
+          HighJump       1.00      1.00      1.00        65
+         HorseRace       1.00      1.00      1.00       247
+       HorseRiding       1.00      0.99      1.00       152
+          HulaHoop       1.00      1.00      1.00        74
+        IceDancing       1.00      1.00      1.00       214
+      JavelinThrow       0.99      1.00      0.99        71
+     JugglingBalls       1.00      1.00      1.00       203
+          JumpRope       1.00      1.00      1.00       369
+       JumpingJack       1.00      1.00      1.00        41
+          Kayaking       0.98      1.00      0.99       136
+          Knitting       1.00      1.00      1.00       147
+
+          accuracy                           1.00      6752
+         macro avg       1.00      1.00      1.00      6752
+      weighted avg       1.00      1.00      1.00      6752
