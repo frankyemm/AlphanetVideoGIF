@@ -1,6 +1,13 @@
+# Model checkpoints
+checkpoints/
+*/checkpoints/
+
+# Outputs
+*.gif
+*.mp4
+
+# Python
 .env
-.env.local
-.env.production
-.env.development
-.env.test
+__pycache__/
+
 src
